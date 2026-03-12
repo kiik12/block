@@ -1,0 +1,1 @@
+bmp_core.o: mat/bmp_core.c mat/bmp_core.h
